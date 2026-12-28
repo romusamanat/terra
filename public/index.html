@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="Terra is a contemporary restaurant in Bishkek. Explore the menu, order delivery or pickup, and book a table.">
+  <title>Terra — Contemporary Restaurant</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/fonts/fonts.css">
+  <link rel="stylesheet" href="/style.css?v=20261229-en-hero">
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="flower" viewBox="0 0 48 48"><path d="M24 2c0 12-3 17-8 22 5 5 8 10 8 22 0-12 3-17 8-22-5-5-8-10-8-22Z M2 24c12 0 17-3 22-8 5 5 10 8 22 8-12 0-17 3-22 8-5-5-10-8-22-8Z M8 8c8 8 13 10 20 10 0 7 2 12 12 22-9-9-15-11-22-11 0-7-2-13-10-21Z M40 8c-8 8-10 13-10 20-7 0-12 2-22 12 9-9 11-15 11-22 7 0 13-2 21-10Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z M9 9V6a3 3 0 0 1 6 0v3"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l4 2"/></symbol>
+    <symbol id="truck" viewBox="0 0 24 24"><path d="M2 5h12v12H2z M14 9h4l4 4v4h-8"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="menuicon" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
+    <symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></symbol>
+  </svg>
+  <header class="site-header">
+    <div class="header-inner wrap">
+      <a class="brand" href="#top" aria-label="Terra, home">
+        <svg class="brand-mark"><use href="#flower"/></svg>
+        <span class="brand-text">Terra<small>RESTAURANT</small></span>
+      </a>
+      <nav class="main-nav" id="navigation" aria-label="Main navigation">
+        <a href="#menu">Menu</a><a href="#about">About</a><a href="#visit">Visit</a>
+      </nav>
+      <div class="header-actions">
+        <button class="account-button" id="open-account" type="button">Sign in</button>
+        <button class="cart-button" id="open-cart"><svg class="icon"><use href="#bag"/></svg><span>Cart</span><b id="cart-count">0</b></button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Open navigation menu" aria-expanded="false"><svg class="icon"><use href="#menuicon"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <div class="eyebrow light"><span class="eyeline"></span> CONTEMPORARY CUISINE</div>
+          <h1 id="hero-title">A taste you'll<br><em>come back for.</em></h1>
+          <p>Seasonal ingredients, dishes with character, and a warm welcome in the heart of Bishkek.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#menu">Explore the menu <svg class="icon"><use href="#arrow"/></svg></a>
+            <button class="button outline" data-dialog="reservation">Book a table</button>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="/images/hero.jpg" alt="A selection of dishes from the restaurant" fetchpriority="high">
+          <div class="photo-seal" aria-hidden="true"><svg><use href="#flower"/></svg><span>TERRA · KITCHEN</span></div>
+        </div>
+      </div>
+    </section>
+    <section class="info-strip" aria-label="Restaurant information">
+      <div class="wrap info-grid">
+        <a href="#visit"><span class="info-icon"><svg class="icon"><use href="#pin"/></svg></span><span><small>FIND US</small><strong>87 Toktogul St, Bishkek</strong></span></a>
+        <div><span class="info-icon"><svg class="icon"><use href="#clock"/></svg></span><span><small>OPENING HOURS</small><strong>Daily, 10 am–11 pm</strong></span></div>
+        <button data-dialog="order"><span class="info-icon"><svg class="icon"><use href="#truck"/></svg></span><span><small>YOUR WAY</small><strong>Delivery and pickup</strong></span></button>
+      </div>
+    </section>
+    <section class="menu-section wrap" id="menu">
+      <div class="section-heading">
+        <div><div class="eyebrow"><span class="eyeline"></span> FROM OUR KITCHEN</div><h2>Restaurant menu</h2></div>
+        <p>Choose a dish and order online<br class="desktop-break"> or enjoy it at the restaurant.</p>
+      </div>
+      <div class="categories" id="categories" aria-label="Menu categories"><button class="category active" data-category="all" aria-pressed="true">All dishes</button><button class="category" data-category="salads" aria-pressed="false">Salads</button><button class="category" data-category="hot" aria-pressed="false">Mains</button><button class="category" data-category="pizza" aria-pressed="false">Pizza</button><button class="category" data-category="desserts" aria-pressed="false">Desserts</button></div>
+      <div class="dish-grid" id="dish-grid" aria-live="polite"><p>Loading menu…</p></div>
+      <div class="menu-error" id="menu-error" hidden></div>
+    </section>
+    <section class="about-section" id="about">
+      <div class="wrap about-grid">
+        <img src="/images/restaurant.jpg" alt="The warm interior at Terra" loading="lazy">
+        <div class="about-copy"><div class="eyebrow"><span class="eyeline"></span> ABOUT TERRA</div>
+          <h2>A place to gather</h2>
+          <p>At Terra, familiar flavors meet a contemporary approach to cooking. Join us for a relaxed lunch, a family dinner, or time with friends.</p>
+          <button class="button dark" data-dialog="reservation">Reserve a table <svg class="icon"><use href="#arrow"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <section class="visit-section wrap" id="visit">
+      <div><div class="eyebrow"><span class="eyeline"></span> VISIT US</div><h2>We'd love to see you</h2><p>87 Toktogul St, Bishkek<br>Open daily, 10 am–11 pm</p></div>
+      <button class="button dark" data-dialog="inquiry">Get in touch <svg class="icon"><use href="#arrow"/></svg></button>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span class="footer-brand">Terra</span><span>Contemporary restaurant</span><a href="#top">Back to top ↑</a></div></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title"></h2><button class="close-button" id="close-dialog" aria-label="Close"><svg class="icon"><use href="#close"/></svg></button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/app.js?v=20261229-usd"></script>
+</body>
+</html>
